@@ -1,0 +1,219 @@
+﻿/* Create Incident Page */
+
+.page:has(.incident-form),
+.page:has(.create-success) {
+    max-width: 1200px;
+}
+
+.page > h1 {
+    color: #17243b;
+    margin-bottom: 8px;
+}
+
+.page > p {
+    color: #64748b;
+    margin-bottom: 24px;
+}
+
+/* Incident Form Card */
+
+.page .incident-form {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 28px;
+    margin-top: 24px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.page .incident-form-heading {
+    margin-bottom: 26px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.page .incident-form-heading h2 {
+    font-size: 21px;
+    color: #17243b;
+    margin-bottom: 6px;
+}
+
+.page .incident-form-heading p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Form Grid */
+
+.page .incident-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.page .incident-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.page .incident-field.full-width {
+    grid-column: 1 / -1;
+}
+
+.page .incident-field label {
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.page .incident-field input,
+.page .incident-field select,
+.page .incident-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 12px 14px;
+    background: #ffffff;
+    color: #17243b;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.page .incident-field textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.page .incident-field input:focus,
+.page .incident-field select:focus,
+.page .incident-field textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.page .incident-field input[readonly],
+.page .incident-field input:disabled {
+    background: #f1f5f9;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+/* Form Actions */
+
+.page .incident-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.page .incident-cancel-button,
+.page .incident-submit-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.page .incident-cancel-button {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #334155;
+}
+
+.page .incident-cancel-button:hover {
+    background: #f1f5f9;
+}
+
+.page .incident-submit-button {
+    background: #2563eb;
+    border: 1px solid #2563eb;
+    color: #ffffff;
+}
+
+.page .incident-submit-button:hover {
+    background: #1d4ed8;
+}
+
+.page .incident-submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Error and Success States */
+
+.page .incident-form-error {
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+.create-success {
+    padding: 36px;
+    margin-top: 24px;
+    background: #ffffff;
+    border: 1px solid #bbf7d0;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.create-success h2 {
+    color: #15803d;
+    margin-bottom: 12px;
+}
+
+.create-success p {
+    color: #475569;
+    margin-bottom: 24px;
+}
+
+.create-success a,
+.create-success button {
+    display: inline-block;
+    padding: 12px 18px;
+    margin: 6px;
+    background: #2563eb;
+    border: 0;
+    border-radius: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+    .page .incident-form {
+        padding: 18px;
+    }
+
+    .page .incident-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page .incident-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .page .incident-form-actions button {
+        width: 100%;
+    }
+}

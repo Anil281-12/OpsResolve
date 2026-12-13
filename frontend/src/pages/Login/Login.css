@@ -1,0 +1,231 @@
+/* Login page layout */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 20px;
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b
+    );
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Application branding */
+
+.login-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #ffffff;
+}
+
+.login-brand svg {
+    font-size: 36px;
+    color: #60a5fa;
+}
+
+.login-brand h1 {
+    font-size: 34px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+.login-subtitle {
+    color: #cbd5e1;
+    font-size: 14px;
+    text-align: center;
+    margin: 10px 0 30px;
+}
+
+/* Login card */
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 36px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.login-card h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.login-description {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 28px;
+}
+
+/* Form labels */
+
+.login-card label {
+    display: block;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Input fields */
+
+.login-input {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 14px;
+    min-height: 48px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    margin-bottom: 22px;
+    background-color: #f8fafc;
+    transition: border-color 0.2s,
+                box-shadow 0.2s;
+}
+
+.login-input > svg {
+    color: #64748b;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.login-input input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #0f172a;
+    font-size: 14px;
+    padding: 14px 0;
+}
+
+.login-input input::placeholder {
+    color: #94a3b8;
+}
+
+.login-input:focus-within {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Show and hide password */
+
+.password-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    color: #64748b;
+    font-size: 18px;
+    padding: 6px;
+    cursor: pointer;
+}
+
+.password-toggle:hover {
+    color: #2563eb;
+}
+
+/* Sign in button */
+
+.login-button {
+    width: 100%;
+    min-height: 48px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.login-button:hover:not(:disabled) {
+    background-color: #1d4ed8;
+}
+
+.login-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* Error message */
+
+.login-error {
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    overflow-wrap: anywhere;
+}
+
+/* Security information */
+
+.login-security {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 22px;
+    margin-top: 26px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.login-security svg {
+    color: #16a34a;
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+/* Footer */
+
+.login-footer {
+    color: #94a3b8;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 26px;
+}
+
+/* Responsive design */
+
+@media (max-width: 480px) {
+    .login-page {
+        padding: 24px 16px;
+    }
+
+    .login-card {
+        padding: 26px 22px;
+    }
+
+    .login-brand h1 {
+        font-size: 30px;
+    }
+
+    .login-subtitle {
+        font-size: 12px;
+    }
+
+    .login-card h2 {
+        font-size: 24px;
+    }
+}

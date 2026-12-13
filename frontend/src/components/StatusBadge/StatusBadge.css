@@ -1,0 +1,33 @@
+.incident-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    background-color: #f1f5f9;
+    color: #475569;
+}
+
+.badge-open,
+.badge-high {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.badge-investigating,
+.badge-medium {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.badge-resolved,
+.badge-low {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.badge-critical {
+    background-color: #881337;
+    color: #ffffff;
+}

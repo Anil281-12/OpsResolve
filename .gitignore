@@ -1,0 +1,26 @@
+﻿# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+
+# Local database and backups
+demo-db*.json
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Windows system files
+desktop.ini
